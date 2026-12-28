@@ -1,3 +1,4 @@
+import Contributions from "./Contributions";
 import React from "react";
 import ProjectBox from "./ProjectBox";
 import yt from "../images/yt.webp";
@@ -44,6 +45,7 @@ const Projects = () => {
           </button>
         </a>
       </div>
+      <Contributions />
     </div>
   );
 };

@@ -1,3 +1,4 @@
+import Contributions from "./Contributions";
 import React from 'react';
 import Lottie from  "lottie-react";
 import SpaceBoy from "../LottieFiles/SpaceBoy.json";
@@ -33,9 +34,7 @@ const Home = () => {
             that impacts lives. 
             I want to do work that challenges me as a developer & work that I can 
             be proud of.<br /><br />
-            I am fluent in <b>Java</b> and know a bit of <b>Python</b> and am working on a few 
-            projects in the <b>MERN</b> stack.<br />
-            I plan to learn <b>Next.js</b>, <b>Three.js</b> and<b> Typescript</b> in the near future. <br /><br />
+            I build cloud software with Angular, Node.js and TypeScript, and contribute to open-source projects in TypeScript and Go. <br /><br />
             Also, I love <b>coffee</b> <CiCoffeeCup style={{scale:"1.5", rotate:"15deg"}}/>   
           </p>
         </div>
@@ -43,6 +42,7 @@ const Home = () => {
           <img className='Avatar' src={Avatar} alt="" />
         </Tilt>
       </div>
+      <Contributions compact />
     </div>
   )
 }

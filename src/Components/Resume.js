@@ -1,3 +1,4 @@
+import Contributions from "./Contributions";
 import React, { useState } from 'react';
 import { BsDownload } from "react-icons/bs";
 import pdf from "../Resume.pdf";
@@ -18,18 +19,21 @@ const Resume = () => {
   window.addEventListener("resize", handleResize);
 
   return (
+    <>
     <div className='ResumePage'>
       <Document file={pdf} className="resumeview">
           <Page pageNumber= {1} scale={wid<700 ? ( wid>475? 0.7: 0.5): 1}/>
       </Document>
 
-      <a href={pdf} target='_blank' download="Ansh's Resume">
+      <a href={pdf} target="_blank" rel="noopener noreferrer" download="Ansh's Resume">
         <button className='downloadCV' type='button'>
           <h3><BsDownload/>&nbsp; Download CV</h3>
         </button>
       </a>
 
     </div>
+    <Contributions compact />
+    </>
   )
 }
 
