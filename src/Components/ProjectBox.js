@@ -4,6 +4,11 @@ import { CgFileDocument } from "react-icons/cg";
 
 const ProjectBox = ({ projectPhoto, projectName }) => {
   const desc = {
+    DiskBackup: {
+      desc: "Back up Linux filesystems, LVM volumes and PostgreSQL databases. Reuse identical blocks across snapshots and verify each block during restore.",
+      github: "https://github.com/ANSH-JAIN-0210/diskbackup",
+      website: "https://github.com/ANSH-JAIN-0210/diskbackup#readme",
+    },
     "Youtube 2.0": {
       desc: "A fully responsive YouTube clone built with React, featuring a modern UI, video playback, and seamless user interaction.",
       github: "https://github.com/ANSH-JAIN-0210/youtube-2.0",
@@ -43,7 +48,7 @@ const ProjectBox = ({ projectPhoto, projectName }) => {
 
   return (
     <div className="projectBox">
-      <img className="projectPhoto" src={projectPhoto} alt="Project display" />
+      {projectPhoto && <img className="projectPhoto" src={projectPhoto} alt="Project display" />}
       <div>
         <h3>{projectName}</h3>
         <p>{project.desc}</p>
@@ -59,7 +64,7 @@ const ProjectBox = ({ projectPhoto, projectName }) => {
         </a>
         <a href={project.website} target="_blank" rel="noopener noreferrer">
           <button className="projectbtn">
-            <CgFileDocument /> Demo
+            <CgFileDocument /> {projectName === "DiskBackup" ? "Guide" : "Demo"}
           </button>
         </a>
       </div>
