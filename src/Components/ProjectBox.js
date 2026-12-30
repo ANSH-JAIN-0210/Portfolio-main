@@ -4,6 +4,11 @@ import { CgFileDocument } from "react-icons/cg";
 
 const ProjectBox = ({ projectPhoto, projectName }) => {
   const desc = {
+    MemFlux: {
+      desc: "Independent AI systems research on local LLM session checkpointing. Validated real KV restoration with llama.cpp and benchmarked native caching, replay and adaptive policies under compiler load.",
+      github: "https://github.com/ANSH-JAIN-0210/memflux",
+      website: "/memflux.html",
+    },
     DiskBackup: {
       desc: "Back up Linux filesystems, LVM volumes and PostgreSQL databases. Reuse identical blocks across snapshots and verify each block during restore.",
       github: "https://github.com/ANSH-JAIN-0210/diskbackup",
@@ -64,7 +69,7 @@ const ProjectBox = ({ projectPhoto, projectName }) => {
         </a>
         <a href={project.website} target="_blank" rel="noopener noreferrer">
           <button className="projectbtn">
-            <CgFileDocument /> {projectName === "DiskBackup" ? "Guide" : "Demo"}
+            <CgFileDocument /> {projectName === "MemFlux" ? "Case study" : projectName === "DiskBackup" ? "Guide" : "Demo"}
           </button>
         </a>
       </div>

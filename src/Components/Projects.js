@@ -16,6 +16,7 @@ const Projects = () => {
       </h1>
       <div className="project">
         
+        <ProjectBox projectName="MemFlux" />
         <ProjectBox projectName="DiskBackup" />
         <ProjectBox projectPhoto={yt} projectName="Youtube 2.0" />
         <ProjectBox projectPhoto={gemini} projectName="Gemini" />
