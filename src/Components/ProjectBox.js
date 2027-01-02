@@ -4,6 +4,12 @@ import { CgFileDocument } from "react-icons/cg";
 
 const ProjectBox = ({ projectPhoto, projectName }) => {
   const desc = {
+    Threadport: {
+      desc: "A desktop companion for Claude Code. Resume a local chat across authorized profiles, find running sessions and automate test runs. Available for Windows, macOS and Linux.",
+      github: "https://github.com/ANSH-JAIN-0210/threadport",
+      website: "https://ansh-jain-0210.github.io/threadport/",
+      label: "Website",
+    },
     MemFlux: {
       desc: "Independent AI systems research on local LLM session checkpointing. Validated real KV restoration with llama.cpp and benchmarked native caching, replay and adaptive policies under compiler load.",
       github: "https://github.com/ANSH-JAIN-0210/memflux",
@@ -53,7 +59,7 @@ const ProjectBox = ({ projectPhoto, projectName }) => {
 
   return (
     <div className="projectBox">
-      {projectPhoto && <img className="projectPhoto" src={projectPhoto} alt="Project display" />}
+      {projectPhoto && <img className="projectPhoto" src={projectPhoto} alt={projectName + " preview"} />}
       <div>
         <h3>{projectName}</h3>
         <p>{project.desc}</p>
@@ -69,7 +75,7 @@ const ProjectBox = ({ projectPhoto, projectName }) => {
         </a>
         <a href={project.website} target="_blank" rel="noopener noreferrer">
           <button className="projectbtn">
-            <CgFileDocument /> {projectName === "MemFlux" ? "Case study" : projectName === "DiskBackup" ? "Guide" : "Demo"}
+            <CgFileDocument /> {project.label || (projectName === "MemFlux" ? "Case study" : projectName === "DiskBackup" ? "Guide" : "Demo")}
           </button>
         </a>
       </div>

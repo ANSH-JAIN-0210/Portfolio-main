@@ -7,6 +7,7 @@ import cloth from "../images/e-commerce.webp";
 import job from "../images/job.png";
 import gemini from "../images/gemini.png";
 import invoice from "../images/invoice.jpeg";
+import threadport from "../images/threadport.png";
 
 const Projects = () => {
   return (
@@ -16,6 +17,7 @@ const Projects = () => {
       </h1>
       <div className="project">
         
+        <ProjectBox projectName="Threadport" projectPhoto={threadport} />
         <ProjectBox projectName="MemFlux" />
         <ProjectBox projectName="DiskBackup" />
         <ProjectBox projectPhoto={yt} projectName="Youtube 2.0" />
